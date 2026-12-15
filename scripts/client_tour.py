@@ -17,8 +17,8 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LAUNCH = r"C:\Users\casey\.claude\tools\launch-isolated.ps1"
-OWNS = r"C:\Users\casey\.claude\tools\who-owns-minecraft.ps1"
+LAUNCH = (__import__("os").path.expanduser("~") + '\\.claude\\tools\\launch-isolated.ps1')
+OWNS = (__import__("os").path.expanduser("~") + '\\.claude\\tools\\who-owns-minecraft.ps1')
 SIZE = "1904x1041"
 TIMEOUT = 180
 OPTIONS = (
@@ -45,8 +45,7 @@ def tour(layer, viewer=None, deps=""):
     start = time.time()
     # The client runs on the hidden MCTest desktop (launch-isolated.ps1), so it cannot touch Casey's desktop, focus or cursor.
     # Gradle only through the one global Gradle slot (many sessions build on this PC).
-    command = ('"C:\\Program Files\\Git\\bin\\bash.exe" /c/Users/casey/.claude/tools/gradle-slot.sh ./gradlew runClient '
-               '--no-daemon -q ' + " ".join(extra) + " > run\\launch.out 2>&1")
+    command = (('"C:\\Program Files\\Git\\bin\\bash.exe" ' + __import__("os").path.expanduser("~").replace("\\", "/") + '/.claude/tools/gradle-slot.sh ./gradlew runClient --no-daemon -q ') + " ".join(extra) + " > run\\launch.out 2>&1")
     started = subprocess.run(["powershell", "-NoProfile", "-File", LAUNCH, "-Run", "-WaitMinutes", "90", "-WorkDir",
                               str(folder), "-Command", command], env=env, capture_output=True, text=True)
     print((started.stdout + started.stderr).strip()[-600:], flush=True)

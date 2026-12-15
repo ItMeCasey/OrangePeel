@@ -42,7 +42,7 @@ def check(layer):
         "motd=OrangePeel server check\nmax-tick-time=-1\n")
     log = []
     # Gradle only through the one global Gradle slot (many sessions build on this PC).
-    proc = subprocess.Popen([r"C:\Program Files\Git\bin\bash.exe", "/c/Users/casey/.claude/tools/gradle-slot.sh", "./gradlew",
+    proc = subprocess.Popen([r"C:\Program Files\Git\bin\bash.exe", (__import__("os").path.expanduser("~").replace("\\", "/") + '/.claude/tools/gradle-slot.sh'), "./gradlew",
                              "runServer", "--no-daemon", "-q"], cwd=folder,
                             env=dict(os.environ, ORANGEPEEL_SELFTEST="1"), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace")
 
