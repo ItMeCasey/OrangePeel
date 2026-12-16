@@ -4,5 +4,5 @@
   "curseforge": {
     "project_id": 1784834
   },
-  "forbidden_in_jar": "/dev/|ShotTour"
+  "strip_from_jar": "(^|/)SelfTest(\\$[^/]*)?\\.class$"
 }
