@@ -1,0 +1,8 @@
+{
+  "id": "orangepeel",
+  "name": "OrangePeel",
+  "curseforge": {
+    "project_id": 1784834
+  },
+  "forbidden_in_jar": "/dev/|ShotTour"
+}
