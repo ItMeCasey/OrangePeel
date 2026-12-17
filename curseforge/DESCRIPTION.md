@@ -1,5 +1,7 @@
 ![OrangePeel](https://raw.githubusercontent.com/ItMeCasey/OrangePeel/main/branding/banners/banner.png)
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/eWwFXeVJep)
+
 **See what every bite is worth, and which food in your pack is the best meal.**
 
 OrangePeel shows what food does before you eat it. Hold a food and your hunger bar previews the points it restores, with the saturation and health regeneration it brings. Hover any food, anywhere, and the tooltip tells you the one thing other food mods leave out: how it compares with the rest of the food you are carrying.
