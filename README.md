@@ -1,5 +1,7 @@
 # OrangePeel
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/eWwFXeVJep)
+
 A food HUD and tooltip for Forge and NeoForge. Hold a food and the hunger bar previews what it restores; hover a food and the
 tooltip ranks it against the other food in your inventory.
 
