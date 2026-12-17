@@ -219,19 +219,14 @@ const ASSETS = {
     r.append(iconImg(104));
     r.append(el("div", {style: "display:flex;flex-direction:column;align-items:flex-start;gap:11px;flex:1"},
       half(pixelText("OrangePeel", 8)),
-      el("div", {class: "tag", style: "font-size:16px"}, "See what your food does. ", el("b", {}, "Pick the best bite.")),
-      el("div", {class: "meta", style: "gap:6px"},
-        el("span", {class: "pill on", style: "font-size:11px;padding:3px 9px"}, "Forge"),
-        el("span", {class: "pill on", style: "font-size:11px;padding:3px 9px"}, "NeoForge"),
-        el("span", {class: "pill", style: "font-size:11px;padding:3px 9px"}, "Food HUD + tooltip"),
-        el("span", {class: "pill", style: "font-size:11px;padding:3px 9px"}, "Meal comparator"))));
+      el("div", {class: "tag", style: "font-size:21px"}, "See what your food does. ", el("b", {}, "Pick the best bite."))));
     const p = TIPS.bread(); p.style.cssText += ";zoom:.5;transform:rotate(2deg)"; r.append(p);
   }],
   social: [1280, 640, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center";
     r.append(iconImg(220));
     r.append(pixelText("OrangePeel", 9));
-    r.append(el("div", {class: "tag"}, "A food HUD and tooltip for Forge and NeoForge."));
+    r.append(el("div", {class: "tag"}, "A food HUD and tooltip."));
   }],
   features: [1920, 1080, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 90px;gap:60px";
@@ -247,8 +242,7 @@ const ASSETS = {
     }
     r.append(grid);
     r.append(el("div", {class: "meta"},
-      el("span", {class: "pill on"}, "Forge"), el("span", {class: "pill on"}, "NeoForge"),
-      el("span", {class: "pill"}, "Works with modded foods"), el("span", {class: "pill"}, "MIT license")));
+      el("span", {class: "pill"}, "Works with modded foods")));
   }],
   tooltip: [1920, 1080, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;gap:50px";
