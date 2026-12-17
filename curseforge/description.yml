@@ -1,0 +1,38 @@
+folder: OrangePeel
+name: OrangePeel
+discord: https://discord.gg/eWwFXeVJep
+summary: See what food does before you eat it, and which food in your pack is the best meal.
+intro: Hold a food and your hunger bar previews what it restores. Hover one and the tooltip tells you how it compares with everything
+  else you're carrying.
+sections:
+- header: features
+  title: Features
+  text: '- **Meal comparison:** "Better than 4 of your other 6 foods", with your best one flagged.
+
+    - **Hunger and saturation preview** right on the bar.
+
+    - **Waste warning** when eating would overfill you.
+
+    - **Effects and health regeneration** before you take the bite.
+
+    - Every overlay can be moved, faded or turned off.'
+- header: compat
+  title: Compatibility
+  text: '- Modded foods work without extra support
+
+    - JEI, EMI and REI
+
+    - ModJS scripting'
+faq:
+- - Does it need to be on the server?
+  - No, except for the exhaustion underlay.
+- - Does it change how food works?
+  - No. It only shows information.
+- - Can I use it in my modpack?
+  - Yes.
+series: ItMeCasey
+related:
+- Kitted
+- SMWTI
+- ControlF
+wiki: https://itmecasey.com/wiki/orangepeel/
