@@ -1,0 +1,136 @@
+{
+  "name": "OrangePeel",
+  "jar": "neoforge-1.21.1/build/libs/orangepeel-neoforge-mc1.21.1-2026.*[0-9].jar",
+  "preset": "homestead",
+  "setup": [
+    {
+      "cmd": "gamerule doDaylightCycle false"
+    },
+    {
+      "cmd": "gamerule doWeatherCycle false"
+    },
+    {
+      "cmd": "gamerule doMobSpawning false"
+    },
+    {
+      "cmd": "gamerule announceAdvancements false"
+    },
+    {
+      "cmd": "gamerule naturalRegeneration false"
+    },
+    {
+      "cmd": "time set 4200"
+    },
+    {
+      "cmd": "weather clear"
+    },
+    {
+      "cmd": "kill @e[type=!player]"
+    },
+    {
+      "cmd": "clear @s"
+    },
+    {
+      "cmd": "difficulty easy"
+    },
+    {
+      "cmd": "item replace entity @s hotbar.0 with minecraft:stick"
+    },
+    {
+      "cmd": "item replace entity @s hotbar.1 with minecraft:bread 12"
+    },
+    {
+      "cmd": "item replace entity @s hotbar.2 with minecraft:cooked_beef 12"
+    },
+    {
+      "cmd": "item replace entity @s hotbar.3 with minecraft:apple 12"
+    },
+    {
+      "cmd": "item replace entity @s hotbar.4 with minecraft:golden_carrot 12"
+    },
+    {
+      "hud": true
+    },
+    {
+      "cmd": "tp @s 0.5 -60 -7 0 5"
+    },
+    {
+      "cmd": "gamemode survival"
+    },
+    {
+      "wait": 20
+    },
+    {
+      "cmd": "effect give @s minecraft:hunger 2 255"
+    },
+    {
+      "wait": 70
+    },
+    {
+      "cmd": "effect clear @s"
+    },
+    {
+      "wait": 160
+    },
+    {
+      "press": "key.hotbar.1"
+    },
+    {
+      "wait": 20
+    }
+  ],
+  "shots": [
+    {
+      "file": "orangepeel_demo.gif",
+      "record": "demo",
+      "title": "Know before you eat",
+      "description": "Hold a food and your hunger bar shows what it will give back.",
+      "zoom": 1.75,
+      "focus": [
+        0.5,
+        0
+      ],
+      "steps": [
+        {
+          "record": "demo"
+        },
+        {
+          "wait": 16
+        },
+        {
+          "press": "key.hotbar.2"
+        },
+        {
+          "wait": 33
+        },
+        {
+          "press": "key.hotbar.3"
+        },
+        {
+          "wait": 33
+        },
+        {
+          "press": "key.hotbar.4"
+        },
+        {
+          "wait": 33
+        },
+        {
+          "press": "key.hotbar.5"
+        },
+        {
+          "wait": 33
+        },
+        {
+          "press": "key.hotbar.1"
+        },
+        {
+          "wait": 12
+        },
+        {
+          "record": null
+        }
+      ]
+    }
+  ]
+}
