@@ -3,12 +3,12 @@ package com.itmecasey.orangepeel.forge;
 import com.itmecasey.orangepeel.ExhaustionSync;
 import com.itmecasey.orangepeel.OrangePeel;
 import com.itmecasey.orangepeel.ServerExhaustion;
+import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.network.ChannelBuilder;
-import net.minecraftforge.network.NetworkDirection;
 import net.minecraftforge.network.PacketDistributor;
 import net.minecraftforge.network.SimpleChannel;
 
@@ -33,14 +33,15 @@ final class ForgeExhaustionNet {
                 .networkProtocolVersion(1)
                 .optional()
                 .simpleChannel()
-                .messageBuilder(Message.class, NetworkDirection.PLAY_TO_CLIENT)
-                .encoder((message, buf) -> buf.writeFloat(message.exhaustion()))
-                .decoder(buf -> new Message(buf.readFloat()))
-                .consumerNetworkThread((message, context) -> {
-                    ExhaustionSync.set(message.exhaustion());
-                    context.setPacketHandled(true);
-                })
-                .add();
+                .play()
+                .clientbound()
+                .add(Message.class,
+                        StreamCodec.of((buf, message) -> buf.writeFloat(message.exhaustion()), buf -> new Message(buf.readFloat())),
+                        (message, context) -> {
+                            ExhaustionSync.set(message.exhaustion());
+                            context.setPacketHandled(true);
+                        })
+                .build();
         TickEvent.PlayerTickEvent.Post.BUS.addListener((TickEvent.PlayerTickEvent.Post e) -> {
             if (e.player() instanceof ServerPlayer player) {
                 ServerExhaustion.onPlayerTick(player.getUUID(), player.getFoodData(),
