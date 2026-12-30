@@ -115,3 +115,12 @@ tasks.withType(Test).configureEach {
 tasks.named('jar') {
     exclude 'com/itmecasey/orangepeel/compat/ShotTour*', 'com/itmecasey/orangepeel/compat/UiInput*'
 }
+
+// Public API jar containing only com.itmecasey.orangepeel.api.
+tasks.register('apiJar', Jar) {
+    archiveClassifier = 'api'
+    from(sourceSets.main.output) {
+        include 'com/itmecasey/orangepeel/api/**'
+    }
+}
+tasks.named('assemble') { dependsOn('apiJar') }

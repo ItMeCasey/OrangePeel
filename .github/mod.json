@@ -4,5 +4,13 @@
   "curseforge": {
     "project_id": 1784834
   },
-  "strip_from_jar": "(^|/)SelfTest(\\$[^/]*)?\\.class$"
+  "strip_from_jar": "(^|/)SelfTest(\\$[^/]*)?\\.class$",
+  "tasks": [
+    "build",
+    "apiJar"
+  ],
+  "maven_api": {
+    "artifact": "orangepeel-api",
+    "package": "com/itmecasey/orangepeel/api/"
+  }
 }
