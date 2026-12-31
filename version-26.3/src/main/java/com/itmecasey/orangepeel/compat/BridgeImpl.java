@@ -1,8 +1,8 @@
 package com.itmecasey.orangepeel.compat;
 
-import com.itmecasey.orangepeel.EffectInfo;
+import com.itmecasey.orangepeel.api.EffectInfo;
 import com.itmecasey.orangepeel.ExhaustionSync;
-import com.itmecasey.orangepeel.FoodInfo;
+import com.itmecasey.orangepeel.api.FoodInfo;
 import com.itmecasey.orangepeel.PlayerState;
 import com.itmecasey.orangepeel.client.Bridge;
 import java.util.ArrayList;

@@ -1,7 +1,7 @@
 package com.itmecasey.orangepeel.client;
 
 import com.itmecasey.orangepeel.Config;
-import com.itmecasey.orangepeel.FoodInfo;
+import com.itmecasey.orangepeel.api.FoodInfo;
 import com.itmecasey.orangepeel.FoodMath;
 import com.itmecasey.orangepeel.PlayerState;
 

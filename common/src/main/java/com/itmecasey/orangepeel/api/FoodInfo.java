@@ -1,4 +1,4 @@
-package com.itmecasey.orangepeel;
+package com.itmecasey.orangepeel.api;
 
 import java.util.List;
 

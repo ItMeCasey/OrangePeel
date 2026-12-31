@@ -1,6 +1,5 @@
 package com.itmecasey.orangepeel.api;
 
-import com.itmecasey.orangepeel.FoodInfo;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
 import net.minecraft.network.chat.Component;

@@ -1,6 +1,6 @@
 package com.itmecasey.orangepeel.client;
 
-import com.itmecasey.orangepeel.FoodInfo;
+import com.itmecasey.orangepeel.api.FoodInfo;
 import com.itmecasey.orangepeel.PlayerState;
 import java.util.List;
 import net.minecraft.world.item.ItemStack;

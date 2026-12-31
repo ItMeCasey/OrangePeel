@@ -1,5 +1,9 @@
 package com.itmecasey.orangepeel;
 
+
+
+import com.itmecasey.orangepeel.api.EffectInfo;
+import com.itmecasey.orangepeel.api.FoodInfo;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;

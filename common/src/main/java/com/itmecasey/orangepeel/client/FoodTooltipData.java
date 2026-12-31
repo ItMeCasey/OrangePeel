@@ -1,6 +1,6 @@
 package com.itmecasey.orangepeel.client;
 
-import com.itmecasey.orangepeel.FoodInfo;
+import com.itmecasey.orangepeel.api.FoodInfo;
 import com.itmecasey.orangepeel.MealComparator;
 import com.itmecasey.orangepeel.PlayerState;
 import net.minecraft.world.inventory.tooltip.TooltipComponent;

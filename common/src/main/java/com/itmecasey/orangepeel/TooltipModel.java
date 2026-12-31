@@ -1,5 +1,9 @@
 package com.itmecasey.orangepeel;
 
+
+
+import com.itmecasey.orangepeel.api.EffectInfo;
+import com.itmecasey.orangepeel.api.FoodInfo;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;

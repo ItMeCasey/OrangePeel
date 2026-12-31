@@ -1,5 +1,7 @@
 package com.itmecasey.orangepeel;
 
+
+import com.itmecasey.orangepeel.api.FoodInfo;
 /** Food and regeneration arithmetic. Pure, so it is unit tested without a running game. */
 public final class FoodMath {
     public static final int MAX_FOOD = 20;
